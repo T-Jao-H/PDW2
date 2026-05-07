@@ -1,0 +1,83 @@
+<!--
+    Thomas Her
+    Personal Dashboard Website
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.60.0/dist/phaser.min.js"></script>
+    <link type="text/css" rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+    <audio id="mainMusic" loop src="M@GICALCURE! LOVE SHOT! - SAWTOWNE (Off Vocal Instrumental).mp3"></audio>
+    <audio id="leftMusic" loop src="Inst_zako.mp3.mp3"></audio>
+    <audio id="rightMusic" loop src="Machine Love - JamieP (Off Vocal Instrumental).mp3"></audio>
+
+    <div class="side-barrier left-barrier" id="leftBarrier">
+        <button class="panel-toggle" onclick="togglePanel('leftBarrier')">▶</button>
+        <div class="panel-content">
+            <h2>Interests</h2>
+            <div class="panel-text-block">
+                <p>These are my interests!</p>
+                <p>These are my interests!</p>
+                <p>I'm interested in video game programming, video game design, character creation, character design, animation, art, music creation, and I'm also into lots of story creations!</p>
+            </div>
+            <button class="close-panel-btn" onclick="togglePanel('leftBarrier')">Close Panel</button>
+        </div>
+    </div>
+
+    <div class="side-barrier right-barrier" id="rightBarrier">
+        <button class="panel-toggle" onclick="togglePanel('rightBarrier')">◀</button>
+        <div class="panel-content">
+            <h2>Extras</h2>
+            <div class="extra-socials">
+                <a href="#" target="_blank">s1</a>
+                <a href="#" target="_blank">s2</a>
+                <a href="#" target="_blank">YouTube</a>
+            </div>
+            <div class="panel-text-block">
+                <p>Looking for more things about me? I'm glad! Check me out here if you'd like!</p>
+            </div>
+            <button class="close-panel-btn" onclick="togglePanel('rightBarrier')">Close Panel</button>
+        </div>
+    </div>
+    
+    <div class="theme-switch-wrapper">
+        <button class="theme-toggle" id="themeToggleBtn" onclick="toggleTheme()">🌙 Dark Mode</button>
+    </div>
+
+    <header>
+        <img src="PFP.gif" alt="Profile Picture" class="profile-img" id="profileImage">
+        <h1>Thomas J. Her</h1>
+        <p>This is a website for websites that might site a web or a web of websites consisting of my websites.</p>
+    </header>
+
+    <main class="dashboard-grid">
+        <div class="card">
+            <h2>Current Time</h2>
+            <div class="clock-time" id="clockTime">00:00:00</div>
+            <div class="clock-date" id="clockDate">Loading date...</div>
+        </div>
+        <div class="card">
+            <h2>Weather Forecast</h2>
+            <div class="weather-temp" id="weatherTemp">--°</div>
+            <div class="weather-desc" id="weatherDesc">Fetching weather...</div>
+        </div>
+        <div class="card">
+            <h2>Quick Links</h2>
+            <div class="links-list">
+                <a href="https://github.com/T-Jao-H" target="_blank">GitHub Profile</a>
+                <a href="https://linkedin.com" target="_blank">LinkedIn Dashboard</a>
+                <a href="https://codepen.io" target="_blank">CodePen Workspace</a>
+            </div>
+        </div>
+    </main>
+
+    <script src="java.js"></script>
+</body>
+</html>
